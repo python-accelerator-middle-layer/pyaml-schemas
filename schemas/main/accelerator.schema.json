@@ -2865,6 +2865,24 @@
                                 "default": 1.0,
                                 "title": "Crosstalk"
                               },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
+                              },
                               "powerconverter": {
                                 "default": null,
                                 "title": "Powerconverter",
@@ -3805,6 +3823,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
@@ -4750,6 +4786,24 @@
                                 "default": 1.0,
                                 "title": "Crosstalk"
                               },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
+                              },
                               "powerconverter": {
                                 "default": null,
                                 "title": "Powerconverter",
@@ -5693,6 +5747,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
@@ -6638,6 +6710,24 @@
                                 "default": 1.0,
                                 "title": "Crosstalk"
                               },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
+                              },
                               "powerconverter": {
                                 "default": null,
                                 "title": "Powerconverter",
@@ -6847,8 +6937,18 @@
                     "type": "string"
                   },
                   "function": {
-                    "title": "Function",
-                    "type": "string"
+                    "anyOf": [
+                      {
+                        "items": {
+                          "type": "string"
+                        },
+                        "type": "array"
+                      },
+                      {
+                        "type": "string"
+                      }
+                    ],
+                    "title": "Function"
                   },
                   "elements": {
                     "anyOf": [
@@ -7599,6 +7699,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
@@ -8541,6 +8659,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
@@ -9486,6 +9622,24 @@
                                 "default": 1.0,
                                 "title": "Crosstalk"
                               },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
+                              },
                               "powerconverter": {
                                 "default": null,
                                 "title": "Powerconverter",
@@ -10429,6 +10583,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
@@ -11374,6 +11546,24 @@
                                 "default": 1.0,
                                 "title": "Crosstalk"
                               },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
+                              },
                               "powerconverter": {
                                 "default": null,
                                 "title": "Powerconverter",
@@ -12317,6 +12507,24 @@
                                 ],
                                 "default": 1.0,
                                 "title": "Crosstalk"
+                              },
+                              "polarities": {
+                                "anyOf": [
+                                  {
+                                    "type": "integer"
+                                  },
+                                  {
+                                    "items": {
+                                      "type": "integer"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Polarities"
                               },
                               "powerconverter": {
                                 "default": null,
