@@ -2097,6 +2097,21 @@
                       "string",
                       "null"
                     ]
+                  },
+                  "tune_above_half": {
+                    "anyOf": [
+                      {
+                        "items": {
+                          "type": "boolean"
+                        },
+                        "type": "array"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null,
+                    "title": "Tune Above Half"
                   }
                 },
                 "required": [
