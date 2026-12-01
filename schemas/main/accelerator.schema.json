@@ -1980,7 +1980,7 @@
                 "additionalProperties": false,
                 "properties": {
                   "class": {
-                    "const": "pyaml.diagnostics.bpm.bpm.BPM",
+                    "const": "pyaml.diagnostics.bpm.BPM",
                     "description": "Fully qualified class path.",
                     "title": "Class",
                     "type": "string"
