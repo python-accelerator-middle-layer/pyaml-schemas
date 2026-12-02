@@ -1980,6 +1980,40 @@
                 "additionalProperties": false,
                 "properties": {
                   "class": {
+                    "const": "pyaml.common.switch_element.SwitchElement",
+                    "description": "Fully qualified class path.",
+                    "title": "Class",
+                    "type": "string"
+                  },
+                  "name": {
+                    "title": "Name",
+                    "type": "string"
+                  },
+                  "device": {
+                    "title": "Device",
+                    "type": "string"
+                  },
+                  "description": {
+                    "default": null,
+                    "title": "Description",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "class",
+                  "name",
+                  "device"
+                ],
+                "title": "SwitchElementConfigurationSchema",
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "class": {
                     "const": "pyaml.diagnostics.bpm.BPM",
                     "description": "Fully qualified class path.",
                     "title": "Class",
