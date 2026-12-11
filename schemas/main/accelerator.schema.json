@@ -13224,6 +13224,29 @@
                                 ],
                                 "default": null,
                                 "title": "Variable Names"
+                              },
+                              "variable_deltas": {
+                                "anyOf": [
+                                  {
+                                    "items": {
+                                      "type": "number"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Variable Deltas"
+                              },
+                              "bipolar": {
+                                "default": null,
+                                "title": "Bipolar",
+                                "type": [
+                                  "boolean",
+                                  "null"
+                                ]
                               }
                             },
                             "required": [
@@ -13274,6 +13297,29 @@
                                 ],
                                 "default": null,
                                 "title": "Variable Names"
+                              },
+                              "variable_deltas": {
+                                "anyOf": [
+                                  {
+                                    "items": {
+                                      "type": "number"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Variable Deltas"
+                              },
+                              "bipolar": {
+                                "default": null,
+                                "title": "Bipolar",
+                                "type": [
+                                  "boolean",
+                                  "null"
+                                ]
                               },
                               "rf_response": {
                                 "anyOf": [
@@ -13613,6 +13659,29 @@
                             "default": null,
                             "title": "Variable Names"
                           },
+                          "variable_deltas": {
+                            "anyOf": [
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "type": "array"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ],
+                            "default": null,
+                            "title": "Variable Deltas"
+                          },
+                          "bipolar": {
+                            "default": null,
+                            "title": "Bipolar",
+                            "type": [
+                              "boolean",
+                              "null"
+                            ]
+                          },
                           "rf_response": {
                             "anyOf": [
                               {
@@ -13856,6 +13925,29 @@
                                 ],
                                 "default": null,
                                 "title": "Variable Names"
+                              },
+                              "variable_deltas": {
+                                "anyOf": [
+                                  {
+                                    "items": {
+                                      "type": "number"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Variable Deltas"
+                              },
+                              "bipolar": {
+                                "default": null,
+                                "title": "Bipolar",
+                                "type": [
+                                  "boolean",
+                                  "null"
+                                ]
                               }
                             },
                             "required": [
@@ -13906,6 +13998,29 @@
                                 ],
                                 "default": null,
                                 "title": "Variable Names"
+                              },
+                              "variable_deltas": {
+                                "anyOf": [
+                                  {
+                                    "items": {
+                                      "type": "number"
+                                    },
+                                    "type": "array"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ],
+                                "default": null,
+                                "title": "Variable Deltas"
+                              },
+                              "bipolar": {
+                                "default": null,
+                                "title": "Bipolar",
+                                "type": [
+                                  "boolean",
+                                  "null"
+                                ]
                               },
                               "rf_response": {
                                 "anyOf": [
