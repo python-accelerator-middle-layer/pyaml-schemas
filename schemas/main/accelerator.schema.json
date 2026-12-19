@@ -13160,6 +13160,26 @@
                 "additionalProperties": false,
                 "properties": {
                   "class": {
+                    "const": "pyaml.tuning_tools.callback_tool.CallbackTool",
+                    "description": "Fully qualified class path.",
+                    "title": "Class",
+                    "type": "string"
+                  },
+                  "name": {
+                    "title": "Name"
+                  }
+                },
+                "required": [
+                  "class",
+                  "name"
+                ],
+                "title": "CallbackToolConfigurationSchema",
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "class": {
                     "const": "pyaml.tuning_tools.chromaticity.Chromaticity",
                     "description": "Fully qualified class path.",
                     "title": "Class",
